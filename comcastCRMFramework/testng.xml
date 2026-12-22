@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" thread-count="2" name="Suite">
+
+  <test name="Test1">
+  <parameter name = "BROWSER" value = "firefox"/>
+    <classes>
+      <class name="createContactWithObRepository.CreateContactWithObjRepo"/>
+   
+    </classes>
+  </test> 
+  <test name="Test2">
+  <parameter name = "BROWSER" value = "chrome"/>
+    <classes>
+      <class name="cretaeOrganizationWithObRepository.CreateOrgWithObjRepository"/>
+    </classes>
+  </test> <!-- Test -->
+
+</suite> <!-- Suite -->
